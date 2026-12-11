@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attuned Customs</title>
+<meta name="claude:search" content="One-page website for a North Jersey Tesla customization service that installs ambient lighting kits, hybrid floor mats and small add-ons like grille covers, visors and mud flaps in Model 3 and Model Y. Visitors check whether their car qualifies, read how installs work and send a booking request. Dark night-cabin look with real dusk photos of a lit car interior. A local service landing page.">
+<meta name="description" content="OEM+ ambient lighting, hybrid floor mats and add-ons for Tesla Model 3 and Model Y, installed in North Jersey. Check your car and book an install.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Attuned Customs · Tesla lighting and mats, North NJ">
+<meta property="og:description" content="OEM+ ambient lighting, hybrid floor mats and add-ons for Tesla Model 3 and Model Y, installed in North Jersey.">
+<meta property="og:image" content="https://attunedcustoms.com/img/hero-backseat.jpg">
+<meta property="og:url" content="https://attunedcustoms.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Urbanist:wght@300;500;600&display=swap" rel="stylesheet">
+<style>
+/* Night cabin: one palette in both themes. Petrol ground, warm-white ink, ambient aqua that drifts toward blue. */
+:root{color-scheme:dark;--bg:#0d1a1e;--band:#13252b;--deep:#091316;--ink:#eaf1ef;--soft:#a8bcb8;--line:rgba(234,241,239,.13);--glow:#73e2d3;--glow2:#7fa9ff;--disp:'Urbanist',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);font-weight:500;line-height:1.08;margin:0 0 .5em;color:var(--ink)}
+h2{font-size:clamp(32px,4.2vw,46px)}h3{font-size:24px}
+p{margin:0 0 1em;max-width:64ch}a{color:var(--glow)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px/1 'Inter',sans-serif;text-decoration:none;border:1px solid var(--glow);color:var(--glow);background:none;cursor:pointer}
+.btn.solid{background:var(--glow);color:#06201c}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--glow2);outline-offset:3px}
+.note{font-size:13px;color:var(--soft)}
+@keyframes attune{0%,100%{stroke:var(--glow)}50%{stroke:var(--glow2)}}
+@keyframes attunef{0%,100%{fill:var(--glow)}50%{fill:var(--glow2)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:rgba(13,26,30,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:600 20px/1 var(--disp);margin-right:auto}
+.brand svg{width:44px;height:auto;flex:none}
+nav{display:flex;gap:22px}
+nav a{color:var(--soft);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+header .btn{min-height:44px;padding:0 18px;font-size:15px;white-space:nowrap}
+@media(max-width:820px){nav{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Attuned Customs home">
+      <svg width="44" height="26" viewBox="-124 -124 248 149" aria-hidden="true"><defs><linearGradient id="lghdr" gradientUnits="userSpaceOnUse" x1="-96" y1="0" x2="0" y2="-96"><stop offset="0" stop-color="#73e2d3" stop-opacity="0.08"/><stop offset="0.6" stop-color="#73e2d3" stop-opacity="0.6"/><stop offset="1" stop-color="#73e2d3" stop-opacity="1"/></linearGradient><filter id="blhdr" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter></defs><path d="M-96 0 A96 96 0 0 1 0 -96" fill="none" stroke="#2b3a3f" stroke-width="8" stroke-linecap="round"/><path d="M0 -96 A96 96 0 0 1 96 0" fill="none" stroke="#eaf1ef" stroke-width="8" stroke-linecap="round"/><path d="M-96 0 A96 96 0 0 1 0 -96" fill="none" stroke="url(#lghdr)" stroke-width="26" stroke-linecap="round" filter="url(#blhdr)" opacity="0.9"/><path d="M-96 0 A96 96 0 0 1 0 -96" fill="none" stroke="url(#lghdr)" stroke-width="16" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-70" stroke="#eaf1ef" stroke-width="9" stroke-linecap="round"/><circle r="13" fill="#73e2d3"/></svg>
+      Attuned Customs
+    </a>
+    <nav aria-label="Sections">
+      <a href="#installs">Installs</a>
+      <a href="#check">Check your car</a>
+      <a href="#how">How it works</a>
+      <a href="#glow">/Glow</a>
+    </nav>
+    <a class="btn solid" href="#book">Book an install</a>
+  </div>
+</header>
+
+<style>
+.hero{padding:56px 0 72px;background:radial-gradient(120% 80% at 75% 40%,#14303a 0%,var(--bg) 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,54px);font-weight:300}
+.hero h1 b{font-weight:600}
+.hero .lede{font-size:18px;color:var(--soft)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 18px}
+.hero figure{margin:0}
+.heroimg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 40px 90px -30px rgba(80,120,255,.45)}
+.hero figcaption{margin-top:10px}
+.lit{fill:none;stroke:var(--glow);stroke-linecap:round;animation:attune 14s ease-in-out infinite}
+.litf{fill:var(--glow);animation:attunef 14s ease-in-out infinite}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Lighting and mats that feel like they <b>came with your Tesla</b></h1>
+      <p class="lede">Ambient lighting and hybrid floor mats for Model&nbsp;3 and Model&nbsp;Y, installed in North Jersey. OEM+, meaning it looks like the factory should have done it.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#check">Check your car</a>
+        <a class="btn" href="#book">Book an install</a>
+      </div>
+      <p class="note">Installs at your place, or in our garage by appointment.</p>
+    </div>
+    <figure>
+      <img class="heroimg" src="img/hero-backseat.jpg" width="1600" height="1317" alt="Tesla Model Y cabin at dusk seen from the back seat, with blue ambient light along the dash, seat backs and center console">
+      <figcaption class="note">Our own Model Y at dusk. No AI, no filters.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+#installs{background:var(--deep)}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;margin-top:40px}
+.offer h3{font-size:30px;display:flex;align-items:center;gap:12px}
+.offer h3 svg{width:34px;height:34px;flex:none}
+.offer ul{list-style:none;padding:0;margin:0 0 22px;border-top:1px solid var(--line)}
+.offer li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--soft)}
+.offer li::before{content:"";display:inline-block;width:14px;height:2px;background:var(--glow);vertical-align:middle;margin-right:12px;border-radius:2px}
+.status{font-weight:500;color:var(--ink)}
+.extras{margin-top:72px;padding-top:40px;border-top:1px solid var(--line)}
+.extras h3{font-size:30px}
+.addons{list-style:none;padding:0;margin:28px 0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 40px}
+.addons li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--soft);font-size:15px}
+.addons li b{display:block;color:var(--ink);font:500 19px/1.3 var(--disp);margin-bottom:2px}
+@media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr);gap:48px}}
+</style>
+<section id="installs">
+  <div class="wrap">
+    <h2>Two upgrades, installed like they belong there</h2>
+    <p style="color:var(--soft)">Lights you notice when you want to, and mats you never have to think about.</p>
+    <div class="offers">
+      <div class="offer">
+        <h3><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M4 22Q17 10 30 22" class="lit" stroke-width="3"/><path d="M4 22Q17 10 30 22" class="lit" stroke-width="9" opacity=".25"/></svg>Ambient lighting</h3>
+        <p>LightingBugTech kits along the dash, center console, seat backs, footwells and doors. The strips are addressable, so color can travel along them, and with /Glow they move with your music.</p>
+        <ul>
+          <li>Classic and refreshed Model 3 and Model Y, each with its own kit</li>
+          <li>Wiring hidden under trim and carpet</li>
+          <li>/Glow set up on your phone before we leave</li>
+        </ul>
+        <p class="status">Pricing posted soon. Ask for a quote.</p>
+      </div>
+      <div class="offer">
+        <h3><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="6" y="5" width="22" height="24" rx="5" fill="none" stroke="#a8bcb8" stroke-width="2.5"/><rect x="10" y="10" width="14" height="14" rx="3" fill="url(#weave)"/><defs><pattern id="weave" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#2a4248"/><path d="M0 3L3 0" stroke="#73e2d3" stroke-opacity=".5"/></pattern></defs></svg>Hybrid floor mats</h3>
+        <p>A full-coverage all-weather base with a plush carpet insert that snaps in place. Carpet comfort on top, easy cleanup underneath, in mature colors with no busy molded patterns.</p>
+        <ul>
+          <li>Full-coverage base that runs edge to edge</li>
+          <li>Insert snaps out for cleaning or slushy days</li>
+          <li>Flat, clean footwells: no stepped footrests or novelty toppers</li>
+        </ul>
+        <p class="status">The first run is small. Tell us you're interested and you'll hear first.</p>
+      </div>
+    </div>
+    <div class="extras">
+      <h3>Small add-ons, same care</h3>
+      <p style="color:var(--soft)">Quick upgrades we can fit on their own or on the same visit as your lights.</p>
+      <ul class="addons" id="addons"></ul>
+      <p class="status">Quoted per part, with fitting. Parts are ordered once you place a deposit, so allow a little time for shipping.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#check{background:var(--band)}
+.checker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;margin-top:32px;align-items:start}
+.fields{display:grid;gap:18px}
+label{display:block;font-size:14px;color:var(--soft);margin-bottom:6px}
+select,input,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--deep);color:var(--ink);font:16px/1.4 'Inter',sans-serif}
+textarea{min-height:110px;resize:vertical}
+.seg{display:flex;gap:10px;flex-wrap:wrap}
+.seg button{flex:1 1 120px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--deep);color:var(--ink);font:500 15px 'Inter',sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{border-color:var(--glow);color:var(--glow)}
+.result{border-radius:20px;padding:28px;background:var(--deep);border:1px solid var(--line);min-height:220px}
+.result .big{font:500 clamp(26px,3vw,34px)/1.15 var(--disp);margin-bottom:10px}
+.result.ok{border-color:rgba(115,226,211,.5);box-shadow:0 0 0 1px rgba(115,226,211,.15),0 20px 60px -30px rgba(115,226,211,.5)}
+@media(max-width:760px){.checker{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="check">
+  <div class="wrap">
+    <h2>Check your car in ten seconds</h2>
+    <p style="color:var(--soft)">Pick your model and year to see which lighting kit fits.</p>
+    <div class="checker">
+      <div class="fields">
+        <div>
+          <label for="model">Model</label>
+          <select id="model">
+            <option value="">Choose your model</option>
+            <option value="Model Y">Model Y</option>
+            <option value="Model 3">Model 3</option>
+            <option value="Model S">Model S</option>
+            <option value="Model X">Model X</option>
+            <option value="Cybertruck">Cybertruck</option>
+          </select>
+        </div>
+        <div>
+          <label for="year">Model year</label>
+          <select id="year" disabled><option value="">Choose a model first</option></select>
+        </div>
+        <div id="barq" hidden>
+          <label id="barlabel">Does it have a light bar running across the front, between the headlights?</label>
+          <div class="seg" role="group" aria-labelledby="barlabel">
+            <button type="button" data-bar="yes" aria-pressed="false">Yes</button>
+            <button type="button" data-bar="no" aria-pressed="false">No</button>
+          </div>
+        </div>
+      </div>
+      <div class="result" id="result" aria-live="polite">
+        <div class="big">Your result shows here</div>
+        <p style="color:var(--soft)">We confirm every car again before we book it, so there are no surprises on install day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#how{background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:40px 0 64px;border-top:2px solid var(--line);position:relative}
+.steps::before{content:"";position:absolute;top:-2px;left:0;width:100%;height:2px;background:linear-gradient(90deg,var(--glow),var(--glow2),transparent)}
+.step{padding:26px 28px 0 0}
+.step h3{font-size:24px}
+.step p{color:var(--soft)}
+.care{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px;background:var(--band);border-radius:24px;padding:40px}
+.care ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px}
+.care li{color:var(--soft)}
+.care li b{display:block;color:var(--ink);font:500 19px/1.3 var(--disp);margin-bottom:4px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.care{grid-template-columns:minmax(0,1fr);padding:28px}.care ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how">
+  <div class="wrap">
+    <h2>One appointment, start to finish</h2>
+    <div class="steps">
+      <div class="step"><h3>Tell us your car</h3><p>Pick lights, mats or both and when suits you. We reply with a time and a firm price.</p></div>
+      <div class="step"><h3>We install</h3><p>At your place or in our garage, by appointment. Everything is tucked away and tested before we call it done.</p></div>
+      <div class="step"><h3>We tune it to you</h3><p>We set your colors with you, put /Glow on your phone and show you around it.</p></div>
+    </div>
+    <div class="care">
+      <div>
+        <h3 style="font-size:30px">How we treat your car</h3>
+        <p style="color:var(--soft)">We drive the same setup every day, in a 2024 Model Y, so we install it the way we'd want ours done.</p>
+      </div>
+      <ul>
+        <li><b>Seats stay bolted in</b>We position the seats and work around them instead of pulling them out.</li>
+        <li><b>Clips survive</b>Trim comes off with proper tools, so it goes back on tight and quiet.</li>
+        <li><b>Nothing dangles</b>Wires run under carpet and trim, routed clear of the door's emergency release.</li>
+        <li><b>Tested before handover</b>Every zone is checked in the car with you before we leave.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+#glow{background:var(--deep);overflow:hidden}
+#glow .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.feat{list-style:none;padding:0;margin:24px 0;display:grid;gap:16px}
+.feat li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;color:var(--soft)}
+.feat li b{color:var(--ink);font-weight:600}
+.feat svg{width:40px;height:40px}
+.phone{justify-self:center;width:min(280px,80%);aspect-ratio:9/18.5;border-radius:38px;background:#050c0e;border:2px solid #22383d;padding:16px;display:grid;grid-template-rows:auto 1fr auto;gap:14px;box-shadow:0 40px 90px -40px rgba(115,226,211,.45)}
+.phone .t{font:600 22px var(--disp)}
+.ring{place-self:center;width:72%;aspect-ratio:1;border-radius:50%;background:conic-gradient(from 200deg,var(--glow),var(--glow2),#5fd38f,var(--glow));filter:blur(.3px);mask:radial-gradient(circle,transparent 54%,#000 56%);-webkit-mask:radial-gradient(circle,transparent 54%,#000 56%);animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
+.chips span:first-child{border-color:var(--glow);color:var(--glow)}
+@media(max-width:860px){#glow .wrap{grid-template-columns:minmax(0,1fr)}.phone{width:min(220px,70%)}}
+</style>
+<section id="glow">
+  <div class="wrap">
+    <div>
+      <h2>Comes with /Glow</h2>
+      <p style="color:var(--soft)">/Glow is the app we built for these lights. Set a look once and forget it, or let it follow your music, your voice and the drive home.</p>
+      <ul class="feat">
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="8" class="lit" stroke-width="2.5"/><path d="M20 4v5M20 31v5M4 20h5M31 20h5" class="lit" stroke-width="2.5"/></svg><span><b>Welcome scene</b> when your phone joins the car's Bluetooth.</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 26v-8M14 30V12M20 26v-8M26 32V8M32 26v-8" class="lit" stroke-width="2.5"/></svg><span><b>Music and voice reactivity</b> that never records anything.</span></li>
+        <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 28Q20 8 34 28" class="lit" stroke-width="2.5"/><circle cx="20" cy="18" r="3" class="litf"/></svg><span><b>Day to night looks</b> that shift as you drive.</span></li>
+      </ul>
+      <p class="note">Android is in beta now and iPhone is coming. Some features are part of /Glow Pro, and the kit's own app still works too. More at <a href="https://slashglow.com">slashglow.com</a>.</p>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="t">/glow</div>
+      <div class="ring"></div>
+      <div class="chips"><span>Mood</span><span>Music</span><span>Drive</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#about{background:var(--band)}
+#about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+#about blockquote{margin:0;font:300 clamp(26px,3vw,36px)/1.2 var(--disp)}
+#about .sig{margin-top:20px;color:var(--ink);font-weight:600}
+@media(max-width:860px){#about .wrap{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section id="about">
+  <div class="wrap">
+    <div>
+      <h2>Why “Attuned”</h2>
+      <div style="margin:8px 0 24px"><svg width="260" height="156" viewBox="-124 -124 248 149" role="img" aria-label="Attuned dial: a half dial whose light builds from zero to the center, needle centered"><defs><linearGradient id="lgabout" gradientUnits="userSpaceOnUse" x1="-96" y1="0" x2="0" y2="-96"><stop offset="0" stop-color="#73e2d3" stop-opacity="0.08"/><stop offset="0.6" stop-color="#73e2d3" stop-opacity="0.6"/><stop offset="1" stop-color="#73e2d3" stop-opacity="1"/></linearGradient><filter id="blabout" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter></defs><path d="M-96 0 A96 96 0 0 1 0 -96" fill="none" stroke="#2b3a3f" stroke-width="3" stroke-linecap="round"/><path d="M0 -96 A96 96 0 0 1 96 0" fill="none" stroke="#eaf1ef" stroke-width="3" stroke-linecap="round"/><path d="M-87.3 0 A87.3 87.3 0 0 1 87.3 0" fill="none" stroke="#eaf1ef" stroke-width="1.15"/><line x1="-87.3" y1="0.0" x2="-96.0" y2="0.0" stroke="#eaf1ef" stroke-width="1.85"/><line x1="-89.3" y1="-15.7" x2="-94.5" y2="-16.7" stroke="#eaf1ef" stroke-width="1.15"/><line x1="-85.2" y1="-31.0" x2="-90.2" y2="-32.8" stroke="#eaf1ef" stroke-width="1.15"/><line x1="-75.6" y1="-43.7" x2="-83.1" y2="-48.0" stroke="#eaf1ef" stroke-width="1.85"/><line x1="-69.4" y1="-58.3" x2="-73.5" y2="-61.7" stroke="#eaf1ef" stroke-width="1.15"/><line x1="-58.3" y1="-69.4" x2="-61.7" y2="-73.5" stroke="#eaf1ef" stroke-width="1.15"/><line x1="-43.7" y1="-75.6" x2="-48.0" y2="-83.1" stroke="#eaf1ef" stroke-width="1.85"/><line x1="-31.0" y1="-85.2" x2="-32.8" y2="-90.2" stroke="#eaf1ef" stroke-width="1.15"/><line x1="-15.7" y1="-89.3" x2="-16.7" y2="-94.5" stroke="#eaf1ef" stroke-width="1.15"/><line x1="-0.0" y1="-87.3" x2="-0.0" y2="-96.0" stroke="#eaf1ef" stroke-width="1.85"/><line x1="15.7" y1="-89.3" x2="16.7" y2="-94.5" stroke="#eaf1ef" stroke-width="1.15"/><line x1="31.0" y1="-85.2" x2="32.8" y2="-90.2" stroke="#eaf1ef" stroke-width="1.15"/><line x1="43.7" y1="-75.6" x2="48.0" y2="-83.1" stroke="#eaf1ef" stroke-width="1.85"/><line x1="58.3" y1="-69.4" x2="61.7" y2="-73.5" stroke="#eaf1ef" stroke-width="1.15"/><line x1="69.4" y1="-58.3" x2="73.5" y2="-61.7" stroke="#eaf1ef" stroke-width="1.15"/><line x1="75.6" y1="-43.7" x2="83.1" y2="-48.0" stroke="#eaf1ef" stroke-width="1.85"/><line x1="85.2" y1="-31.0" x2="90.2" y2="-32.8" stroke="#eaf1ef" stroke-width="1.15"/><line x1="89.3" y1="-15.7" x2="94.5" y2="-16.7" stroke="#eaf1ef" stroke-width="1.15"/><line x1="87.3" y1="-0.0" x2="96.0" y2="-0.0" stroke="#eaf1ef" stroke-width="1.85"/><path d="M-96 0 A96 96 0 0 1 0 -96" fill="none" stroke="url(#lgabout)" stroke-width="17" stroke-linecap="round" filter="url(#blabout)" opacity="0.9"/><path d="M-96 0 A96 96 0 0 1 0 -96" fill="none" stroke="url(#lgabout)" stroke-width="7" stroke-linecap="round"/><polygon points="0.0,-82.0 4.6,0.0 -4.6,0" fill="#eaf1ef"/><circle r="14.0" fill="none" stroke="#eaf1ef" stroke-width="1.85"/><circle r="5.3" fill="#73e2d3"/></svg></div>
+      <blockquote>After a week, it should feel like it came with the car.</blockquote>
+    </div>
+    <div>
+      <p>A good tool disappears in your hand. The philosopher Martin Heidegger called this being ready-to-hand: you don't notice a hammer while it works, only when it breaks. That's the bar for every install. You should notice the light when you want it, and otherwise forget it was ever added.</p>
+      <p>The name comes from the same place. In German, the word for mood, <i>Stimmung</i>, also means tuning an instrument. Lights tuned to how you feel: attuned. The mark is a tuner’s dial whose light builds as it comes into tune.</p>
+      <p class="sig">Zach, founder</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#photos{background:var(--bg)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,230px);grid-auto-flow:dense;gap:14px;margin-top:28px}
+.gal figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:var(--deep)}
+.gal .tall{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;font-size:14px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+@media(max-width:640px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.gal .tall{grid-row:auto}.gal figure:last-child{grid-column:span 2}}
+</style>
+<section id="photos">
+  <div class="wrap">
+    <h2>From our garage</h2>
+    <p style="color:var(--soft)">Every photo is our own Model Y with the same kit and mats we install. No AI, no filters.</p>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<style>
+#book{background:var(--deep)}
+#book .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+form .full{grid-column:1/-1}
+fieldset{border:0;margin:0;padding:0}
+legend{font-size:14px;color:var(--soft);margin-bottom:6px;padding:0}
+.checks{display:flex;gap:10px;flex-wrap:wrap}
+.checks label{flex:1 1 150px;display:flex;align-items:center;gap:10px;min-height:48px;margin:0;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-size:15px;cursor:pointer}
+.checks input{width:20px;min-height:0;height:20px;accent-color:var(--glow)}
+#sent{grid-column:1/-1;margin:0;padding:16px 18px;border-radius:12px;background:rgba(115,226,211,.1);color:var(--ink)}
+.area{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.area b{display:block;font:500 24px/1.2 var(--disp);margin-bottom:6px}
+@media(max-width:860px){#book .wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="book">
+  <div class="wrap">
+    <div>
+      <h2>Book an install</h2>
+      <p style="color:var(--soft)">Tell us about your car and what you'd like. We'll reply with times and a firm price before anything is booked.</p>
+      <div class="area">
+        <b>Serving North Jersey</b>
+        <p style="color:var(--soft)">At your place, or in our garage by appointment. Not sure we reach you? Ask anyway.</p>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="f-company">Company</label><input id="f-company" name="company" tabindex="-1" autocomplete="off"></div>
+      <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div><label for="f-town">Town or ZIP</label><input id="f-town" name="town" autocomplete="postal-code" required></div>
+      <div class="full"><label for="f-car">Your car</label><input id="f-car" name="car" placeholder="For example, 2023 Model Y" required></div>
+      <fieldset class="full">
+        <legend>Interested in</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="want" value="Ambient lighting" checked> Ambient lighting</label>
+          <label><input type="checkbox" name="want" value="Hybrid floor mats"> Hybrid floor mats</label>
+          <label><input type="checkbox" name="want" value="Add-ons"> Add-ons</label>
+        </div>
+      </fieldset>
+      <div><label for="f-when">Timing</label>
+        <select id="f-when" name="when">
+          <option>As soon as possible</option>
+          <option>In the next month or two</option>
+          <option>Just getting a price for now</option>
+        </select></div>
+      <div><label for="f-heard">How did you hear about us?</label>
+        <select id="f-heard" name="heard">
+          <option value="">Choose one</option>
+          <option>Google</option>
+          <option>Reddit</option>
+          <option>Tesla owners club or group</option>
+          <option>A friend or referral</option>
+          <option>Saw a car we did</option>
+          <option>/Glow</option>
+          <option>Somewhere else</option>
+        </select></div>
+      <div class="full"><label for="f-notes">Anything else?</label><textarea id="f-notes" name="notes" placeholder="Colors you like, which add-ons, questions, best days for you"></textarea></div>
+      <div class="full"><button class="btn solid" type="submit" style="width:100%">Send request</button></div>
+      <p id="sent" hidden aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:#071012;padding:40px 0;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{margin:0}
+</style>
+<footer>
+  <div class="wrap">
+    <p><b style="color:var(--ink)">Attuned Customs</b> · an ORX Design studio · North Jersey</p>
+    <p>Independent installer. Not affiliated with Tesla, Inc. or LightingBugTech.</p>
+    <p>© 2026 Attuned Customs</p>
+  </div>
+</footer>
+
+<script>
+{
+  // Booking requests go to the "Attuned Customs booking requests" Google Form (ORX account),
+  // which feeds its linked Sheet and emails a notice for each new response.
+  const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfAg1sNLDafhd6XUdcM7Ci8c8UnMjJrDVv12-0GvGvHgmAaiA/formResponse';
+  const ENTRY = {name: 'entry.376708311', email: 'entry.2053698038', phone: 'entry.301508895', town: 'entry.1886202314',
+    car: 'entry.1724009588', want: 'entry.262989442', when: 'entry.999333769', heard: 'entry.801936714', notes: 'entry.564773913'};
+  const LIVE = /(^|\.)attunedcustoms\.com$|\.github\.io$/.test(location.hostname);
+
+  const photos = [
+    ['door-blue', 'tall', 'Door and dash lights, door open', 'Open driver door of a Model Y at dusk with blue door and dash lights'],
+    ['footwell-cyan', '', 'Footwell glow on the hybrid mats', 'Driver footwell lit violet over a hybrid floor mat, with cyan dash and console lights'],
+    ['mat-pink', '', 'Passenger side, mat and dash', 'Passenger footwell lit pink over the carpet insert, with a warm dash strip'],
+    ['door-red', 'tall', 'A warmer look from outside', 'Model Y with the driver door open and red ambient light along the dash and door'],
+    ['warm', '', 'Same car, different mood', 'Cabin lit red and lavender, seen through the open driver door'],
+    ['backseat-pink', '', 'Seat backs and console from the rear', 'Back-seat view with pink light lines on the seat backs and center console'],
+    ['door-cyan', '', 'Cyan dash, violet footwell', 'Model Y cabin through the open driver door with cyan dash and door lights and a violet footwell']
+  ];
+  document.getElementById('gal').innerHTML = photos.map(([f, c, cap, alt]) =>
+    `<figure class="${c}"><img src="img/${f}.jpg" alt="${alt}" loading="lazy"><figcaption>${cap}</figcaption></figure>`).join('');
+
+  const years = {'Model 3':[2017,2027],'Model Y':[2020,2027],'Model S':[2012,2027],'Model X':[2016,2027],'Cybertruck':[2024,2027]};
+  const model = document.getElementById('model');
+  const year = document.getElementById('year');
+  const barq = document.getElementById('barq');
+  const result = document.getElementById('result');
+  const carField = document.getElementById('f-car');
+  let bar = '';
+
+  const show = (ok, big, text, car) => {
+    result.className = 'result' + (ok ? ' ok' : '');
+    result.innerHTML = `<div class="big"></div><p style="color:var(--soft)"></p>` +
+      (car ? `<a class="btn solid" href="#book" id="usecar">Book with this car</a>` : '');
+    result.querySelector('.big').textContent = big;
+    result.querySelector('p').textContent = text;
+    const b = document.getElementById('usecar');
+    if (b) b.addEventListener('click', () => { carField.value = car; });
+  };
+
+  const decide = () => {
+    const m = model.value, y = +year.value;
+    barq.hidden = !(m === 'Model Y' && y === 2025);
+    if (!m) return show(false, 'Your result shows here', 'We confirm every car again before we book it, so there are no surprises on install day.');
+    if (!['Model 3','Model Y'].includes(m)) return show(false, `${m}: not on our list yet`, 'Send a request anyway. If there is a kit worth installing, we will tell you.', m);
+    if (!y) return show(false, 'Now pick the year', 'The year tells us whether your car is the classic or the refreshed design.');
+    let refreshed;
+    if (m === 'Model 3') refreshed = y >= 2024;
+    else if (y === 2025) {
+      if (!bar) return show(false, 'One quick question', '2025 was the changeover year for Model Y, so the light bar tells us which design you have.');
+      refreshed = bar === 'yes';
+    } else refreshed = y >= 2026;
+    const kind = refreshed ? 'refreshed' : 'classic';
+    show(true,
+      refreshed ? `Good news: the refreshed ${m} kit fits` : `Good news: the classic ${m} kit fits`,
+      refreshed
+        ? `Refreshed cars use their own kit, built for the new interior. Mats: we confirm fit for your exact car when you book.`
+        : `This is the kit we run in our own Model Y. Mats: we confirm fit for your exact car when you book.`,
+      `${y} ${m} (${kind})`);
+  };
+
+  model.addEventListener('change', () => {
+    const r = years[model.value];
+    bar = '';
+    barq.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    if (!r) { year.disabled = true; year.innerHTML = '<option value="">Choose a model first</option>'; }
+    else {
+      const list = [];
+      for (let y = r[1]; y >= r[0]; y--) list.push(y);
+      year.disabled = false;
+      year.innerHTML = '<option value="">Choose a year</option>' + list.map(y => `<option>${y}</option>`).join('');
+    }
+    decide();
+  });
+  year.addEventListener('change', decide);
+  barq.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    bar = b.dataset.bar;
+    barq.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    decide();
+  });
+
+  const form = document.getElementById('form');
+  const sent = document.getElementById('sent');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const bad = [...form.querySelectorAll('[required]')].find(f => !f.value.trim() || (f.type === 'email' && !f.checkValidity()));
+    if (bad) { sent.hidden = false; sent.textContent = 'Please add your ' + bad.labels[0].textContent.toLowerCase() + '.'; bad.focus(); return; }
+    const data = Object.fromEntries(new FormData(form));
+    data.want = [...form.querySelectorAll('[name=want]:checked')].map(c => c.value).join(', ');
+    if (form.elements.company.value) return;
+    if (!LIVE) {
+      sent.hidden = false;
+      sent.textContent = 'Preview: requests are only sent from attunedcustoms.com.';
+      return;
+    }
+    const body = new URLSearchParams();
+    for (const [k, id] of Object.entries(ENTRY)) body.append(id, data[k] || '');
+    const btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    try {
+      await fetch(FORM_URL, {method: 'POST', mode: 'no-cors', body});
+      form.reset();
+      sent.hidden = false;
+      sent.textContent = 'Thanks! Your request is in. We will reply with times and a firm price.';
+    } catch (err) {
+      sent.hidden = false;
+      sent.textContent = 'That did not go through. Please try again in a moment.';
+    }
+    btn.disabled = false;
+  });
+}
+</script>
+</body>
+</html>
