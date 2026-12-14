@@ -9,6 +9,7 @@ The one-page site for Attuned Customs: Tesla ambient lighting, hybrid floor mats
 - `img/og-hero.jpg` is the 1200 × 630 share image, cropped from the hero photo.
 - `robots.txt` points to `sitemap.xml`, which lists the home page. Update its `lastmod` date when the page changes, and add any new pages to it.
 - `404.html` is the page GitHub Pages shows for an address that doesn't exist.
+- Both pages load Cloudflare Web Analytics from a snippet just before `</body>`. It's cookieless, so there's no consent banner. Any new page needs the same snippet. The site has no Content-Security-Policy; if one is added, it must allow `static.cloudflareinsights.com` in script-src and `cloudflareinsights.com` in connect-src.
 - The JSON-LD block in the head describes the business (AutomotiveBusiness) and its three services. It deliberately has no street address; `areaServed` says "North Jersey" until the list of towns is settled.
 - Booking requests post to the "Attuned Customs booking requests" Google Form in the ORX Google account. Its linked Sheet collects them and the form emails a notice for each one. The entry IDs live in `ENTRY` near the bottom of `index.html`; if a question is added or renamed in the form, check them again.
 - Hosted on GitHub Pages from `main`, with the custom domain in `CNAME`.
